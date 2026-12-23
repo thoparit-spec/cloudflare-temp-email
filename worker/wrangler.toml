@@ -1,0 +1,20 @@
+name = "cloudflare_temp_email"
+main = "src/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = [ "nodejs_compat" ]
+keep_vars = true
+
+[vars]
+PREFIX = "tmp"
+DEFAULT_DOMAINS = ["fbuildozer.com"]
+DOMAINS = ["fbuildozer.com"]
+JWT_SECRET = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ENABLE_USER_CREATE_EMAIL = true
+ENABLE_USER_DELETE_EMAIL = true
+ENABLE_AUTO_REPLY = false
+BLACK_LIST = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "temp-email-db"
+database_id = "0564b4f5-5848-4602-a1e1-46f37caf641e"
