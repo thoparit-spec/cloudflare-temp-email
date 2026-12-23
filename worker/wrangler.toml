@@ -6,8 +6,8 @@ keep_vars = true
 
 [vars]
 PREFIX = "tmp"
-DEFAULT_DOMAINS = ["fbuildozer.com"]
-DOMAINS = ["fbuildozer.com"]
+DEFAULT_DOMAINS = ["fbuldozer.com"]
+DOMAINS = ["fbuldozer.com"]
 JWT_SECRET = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 ENABLE_USER_CREATE_EMAIL = true
 ENABLE_USER_DELETE_EMAIL = true
